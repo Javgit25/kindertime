@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "361571756055",
+    "project_id": "kindertime-7a526",
+    "storage_bucket": "kindertime-7a526.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:361571756055:android:d0d174aa93734e46ab9452",
+        "android_client_info": {
+          "package_name": "com.kindertime.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdVS1XWPuAnbunFKG-uqyWKx9wVZahIwg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
